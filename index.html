@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MedControl - Розклад лікарів</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">✚ MedControl</div>
+        <div class="nav-links">
+            <a href="#">Дашборд</a>
+            <a href="#">Пацієнти</a>
+            <a href="#">Налаштування</a>
+        </div>
+    </nav>
+
+    <main class="container">
+        <aside class="sidebar">
+            <h2>Лікарі</h2>
+            <div class="doctor-selector">
+                <button class="doc-btn active" data-name="Д-р Коваленко О.М." data-spec="Терапевт">Д-р Коваленко О.М. <span>Терапевт</span></button>
+                <button class="doc-btn" data-name="Д-р Мельник В.С." data-spec="Кардіолог">Д-р Мельник В.С. <span>Кардіолог</span></button>
+                <button class="doc-btn" data-name="Д-р Шевченко І.П." data-spec="Хірург">Д-р Шевченко І.П. <span>Хірург</span></button>
+                <button class="doc-btn" data-name="Д-р Бондар А.В." data-spec="Офтальмолог">Д-р Бондар А.В. <span>Офтальмолог</span></button>
+            </div>
+        </aside>
+
+        <section class="content">
+            <header class="content-header">
+                <div>
+                    <h1 id="current-doctor">Д-р Коваленко О.М.</h1>
+                    <p id="current-spec" style="color: var(--text-muted);">Терапевт</p>
+                </div>
+                <button id="add-visit-btn" class="btn-primary">Записати пацієнта +</button>
+            </header>
+
+            <div class="schedule-grid" id="schedule-list">
+                </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

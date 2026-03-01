@@ -1,0 +1,49 @@
+:root {
+    --primary: #2563eb;
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --bg-body: #f1f5f9;
+    --bg-card: #ffffff;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Inter', sans-serif; }
+body { background-color: var(--bg-body); color: var(--text-main); }
+
+.navbar { background: #0f172a; color: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; }
+.container { display: flex; max-width: 1300px; margin: 30px auto; gap: 25px; padding: 0 20px; }
+
+/* Sidebar */
+.sidebar { flex: 1; max-width: 300px; }
+.doc-btn { 
+    width: 100%; padding: 15px; border: none; background: var(--bg-card); 
+    border-radius: 12px; text-align: left; cursor: pointer; margin-bottom: 10px;
+    transition: 0.2s; box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+.doc-btn span { display: block; font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; }
+.doc-btn.active { border-left: 5px solid var(--primary); background: #eff6ff; }
+.doc-btn.active font { font-weight: 700; }
+
+/* Main Content */
+.content { flex: 3; }
+.content-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 25px; }
+.btn-primary { background: var(--primary); color: white; border: none; padding: 10px 20px; border-radius: 8px; cursor: pointer; font-weight: 600; }
+
+/* Schedule Grid */
+.schedule-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 15px; }
+.visit-card { background: white; padding: 15px; border-radius: 12px; border-left: 4px solid #cbd5e1; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+
+/* Статуси */
+.status-free { border-left-color: #cbd5e1; }
+.status-booked { border-left-color: var(--primary); background: #f0f7ff; }
+.status-done { border-left-color: var(--success); background: #f0fdf4; }
+
+.status-badge { font-size: 0.7rem; font-weight: 700; text-transform: uppercase; padding: 4px 8px; border-radius: 4px; display: inline-block; margin-bottom: 10px; }
+.badge-free { background: #e2e8f0; color: #475569; }
+.badge-booked { background: #dbeafe; color: #1e40af; }
+.badge-done { background: #dcfce7; color: #166534; }
+
+.visit-time { font-weight: 700; font-size: 1.1rem; display: block; }
+.visit-patient { font-size: 0.9rem; color: var(--text-main); margin-top: 5px; }
